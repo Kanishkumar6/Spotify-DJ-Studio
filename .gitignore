@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+outputs/
+work/
+*.log
+.DS_Store
+Thumbs.db
